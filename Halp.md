@@ -6,7 +6,7 @@ A. You probably either have the wrong python version installed, or in some cases
 
 Before doing that, my script will check the registry for python.exe (usually associated with Python27). If that fails try the `Force Python Path` button and Paste the folder location of Python27, it looks like [this usually.](https://i.imgur.com/zBZDQub.png)
 
-If you're still having issues lets go back to settings the PATH environment variable, manually.
+If you're still having issues lets go back to setting the PATH environment variable, manually.
 BE CAREFUL HOWEVER, perhaps make a backup of your current PATH variable before doing anything if you're inexperienced. This can mess things up if you delete/overwrite your existing environment variables. Adding onto them won't hurt though, don't worry.
 Here's [an tutorial](https://www.wikihow.com/Install-FFmpeg-on-Windows) thats pretty handy, if you skip to Part 2 "Enabling FFmpeg in the Command Line". 
 
