@@ -1,4 +1,4 @@
-# Heres where I try to help you with some issues you're having
+# Heres where I try to help you with some issues you're having lol
 
 Q. Video Plays after hitting "DATAMOSH IT" button but no glitch?!?
 
