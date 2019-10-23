@@ -1,6 +1,6 @@
 # Heres where I try to help you with some issues you're having lol
 
-Q. Video Plays after hitting "DATAMOSH IT" button but no glitch?!?
+Q. Video Plays after hitting "DATAMOSH IT" button but no glitch?!? (or nothing happens at all)
 
 A. You probably either have the wrong python version installed, or in some cases (like if you're on windows 7) you may need to manually set the Python27 folder in the PATH environment variable. 
 
