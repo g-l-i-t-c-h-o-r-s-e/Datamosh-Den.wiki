@@ -5,3 +5,6 @@ This should be fixed now? Let me know if not...
 
 # Cant find python?
 Try the force python button, and make sure the AHk script and python are installed in your C Drive.
+
+# Shits not working?                                                                                
+Probably my bad programming. Usually restarting the script, or disabling and then re-enabling something works for now.
